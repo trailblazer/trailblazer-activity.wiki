@@ -21,3 +21,5 @@ module Create < Trailblazer::Activity::Railway
   step :b, Output(:success) => Track(:track)
 end
 ```
+
+*note*: the `:input` and `:output` DSL currently doesn't have any effect. Ping me if you need it back.
