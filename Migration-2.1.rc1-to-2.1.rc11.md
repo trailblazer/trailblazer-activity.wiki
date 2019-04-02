@@ -8,6 +8,11 @@ gem "trailblazer-activity-dsl-linear"
 gem "trailblazer-macro", github: "trailblazer/trailblazer-macro", branch: "linear"
 gem "trailblazer-macro-contract", github: "trailblazer/trailblazer-macro-contract", branch: "linear"
 gem "trailblazer-operation", github: "trailblazer/operation", branch: "linear"
+
+group :development, :test do
+  gem "trailblazer-test", github: "trailblazer/trailblazer-test"
+  gem "trailblazer-developer"
+end
 ```
 
 # Railway / Path
