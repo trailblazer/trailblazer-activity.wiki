@@ -1,0 +1,37 @@
+Since between 2.1.rc1 and 2.1.rc11 there's a significant (but necessary) internal refactoring, we decided to have a rather odd version jump.
+
+The following `Gemfile` works. Note that you don't have to use all listed gems.
+
+```ruby
+gem "trailblazer-activity", ">= 0.8.0"
+gem "trailblazer-activity-dsl-linear"
+gem "trailblazer-macro", github: "trailblazer/trailblazer-macro", branch: "linear"
+gem "trailblazer-macro-contract", github: "trailblazer/trailblazer-macro-contract", branch: "linear"
+gem "trailblazer-operation", github: "trailblazer/operation", branch: "linear"
+```
+
+# Railway / Path
+
+Before
+
+```ruby
+module Create
+  extend Trailblazer::Activity::Railway()
+  module_function
+
+  step :a, Output(:success) => :some_id 
+  step :b, Output(:success) => :track
+end
+```
+
+Now
+
+```ruby
+module Create < Trailblazer::Activity::Railway
+
+  step :a, Output(:success) => Id(:some_id )
+  step :b, Output(:success) => Track(:track)
+end
+```
+
+*note*: the `:input` and `:output` DSL currently doesn't have any effect. We will add it shortly.
