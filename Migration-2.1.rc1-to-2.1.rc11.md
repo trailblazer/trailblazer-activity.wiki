@@ -32,7 +32,7 @@ end
 Now
 
 ```ruby
-module Create < Trailblazer::Activity::Railway
+class Create < Trailblazer::Activity::Railway
 
   step :a, Output(:success) => Id(:some_id )
   step :b, Output(:success) => Track(:track)
