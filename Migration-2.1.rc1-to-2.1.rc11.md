@@ -39,4 +39,32 @@ class Create < Trailblazer::Activity::Railway
 end
 ```
 
+## module_function
+
+
+Before
+
+```ruby
+module Create
+  extend Trailblazer::Activity::Railway()
+  module_function
+
+  def a(ctx, *)
+  end
+
+  step method(:a)
+end
+```
+
+Now
+
+```ruby
+class Create < Trailblazer::Activity::Railway
+  def self.a(ctx, *) # class method!
+  end
+
+  step method(:a)
+end
+```
+
 *note*: the `:input` and `:output` DSL currently doesn't have any effect. We will add it shortly.
