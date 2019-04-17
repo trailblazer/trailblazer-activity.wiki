@@ -66,21 +66,8 @@ class Create < Trailblazer::Activity::Railway
   step method(:a)
 end
 ```
+
 *OR*
-
-Before
-
-```ruby
-module Create
-  extend Trailblazer::Activity::Railway()
-  module_function
-
-  def a(ctx, *)
-  end
-
-  step method(:a)
-end
-```
 
 Now
 
