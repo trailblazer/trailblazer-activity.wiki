@@ -75,7 +75,7 @@ Now
 class Create < Trailblazer::Activity::Railway
   step :a
 
-  def a(ctx, *) # class method!
+  def a(ctx, *)
   end
 end
 ```
