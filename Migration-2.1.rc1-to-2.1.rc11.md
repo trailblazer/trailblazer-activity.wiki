@@ -10,7 +10,7 @@ gem "trailblazer-macro-contract", github: "trailblazer/trailblazer-macro-contrac
 gem "trailblazer-operation", github: "trailblazer/operation", branch: "linear"
 
 group :development, :test do
-  gem "trailblazer-test", github: "trailblazer/trailblazer-test"
+  gem "trailblazer-test"
   gem "trailblazer-developer"
 end
 ```
