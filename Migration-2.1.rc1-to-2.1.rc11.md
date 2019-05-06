@@ -67,17 +67,5 @@ class Create < Trailblazer::Activity::Railway
 end
 ```
 
-*OR*
-
-Now
-
-```ruby
-class Create < Trailblazer::Activity::Railway
-  step :a
-
-  def a(ctx, *)
-  end
-end
-```
 
 *note*: the `:input` and `:output` DSL currently doesn't have any effect. We will add it shortly.
