@@ -5,9 +5,9 @@ The following `Gemfile` works. Note that you don't have to use all listed gems.
 ```ruby
 gem "trailblazer-activity", ">= 0.8.0"
 gem "trailblazer-activity-dsl-linear"
-gem "trailblazer-macro", github: "trailblazer/trailblazer-macro", branch: "linear"
-gem "trailblazer-macro-contract", github: "trailblazer/trailblazer-macro-contract", branch: "linear"
-gem "trailblazer-operation", github: "trailblazer/operation", branch: "linear"
+gem "trailblazer-macro", github: "trailblazer/trailblazer-macro"
+gem "trailblazer-macro-contract", github: "trailblazer/trailblazer-macro-contract"
+gem "trailblazer-operation", github: "trailblazer/operation"
 
 group :development, :test do
   gem "trailblazer-test"
