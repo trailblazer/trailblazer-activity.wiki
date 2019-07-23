@@ -1,13 +1,9 @@
-Since between 2.1.rc1 and 2.1.rc11 there's a significant (but necessary) internal refactoring, we decided to have a rather odd version jump.
+Since between 2.1.rc1 and 2.1.rc12 there's a significant (but necessary) internal refactoring, we decided to have a rather odd version jump.
 
 The following `Gemfile` works. Note that you don't have to use all listed gems.
 
 ```ruby
-gem "trailblazer-activity", ">= 0.8.0"
-gem "trailblazer-activity-dsl-linear"
-gem "trailblazer-macro", github: "trailblazer/trailblazer-macro"
-gem "trailblazer-macro-contract", github: "trailblazer/trailblazer-macro-contract"
-gem "trailblazer-operation", github: "trailblazer/operation"
+gem "trailblazer", ">= 2.1.0.rc12"
 
 group :development, :test do
   gem "trailblazer-test"
@@ -131,3 +127,7 @@ class Create < Trailblazer::Operation
   ......
 end
 ```
+
+## NOTES
+
+`:input` and `:output` in `Nested(..)`
