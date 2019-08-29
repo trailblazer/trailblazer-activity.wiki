@@ -22,6 +22,7 @@ module Create
 
   step :a, Output(:success) => :some_id 
   step :b, Output(:success) => :track
+  step :c, magnetic_to: [:track]
 end
 ```
 
@@ -32,6 +33,7 @@ class Create < Trailblazer::Activity::Railway
 
   step :a, Output(:success) => Id(:some_id )
   step :b, Output(:success) => Track(:track)
+  step :c, magnetic_to: :track
 end
 ```
 
